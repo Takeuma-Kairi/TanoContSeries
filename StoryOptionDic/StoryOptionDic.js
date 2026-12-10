@@ -12,7 +12,7 @@ const STORY_OPTIONS =
 {name:	'Suihoun'	,script:	Suihoun	,under_writable:	true	,cleartext_filename:	"Suihoun"},
 {name:	'Ippu'	,script:	Ippu	,under_writable:	false	,cleartext_filename:	'Ippu'},
 {name:	'Yoshine'	,script:	Yoshine	,under_writable:	false	,cleartext_filename:	'Yoshine'},
-{name:	'Hitami'	,script:	Hitami	,under_writable:	true	,cleartext_filename:	''},
+{name:	'Hitami'	,script:	Hitami	,under_writable:	true	,cleartext_filename:	'Hitami'},
 {name:	'Inome2'	,script:	Inome2	,under_writable:	false	,cleartext_filename:	''},
 {name:	'Minda3'	,script:	Minda3	,under_writable:	true	,cleartext_filename:	''},
 {name:	'Inome3'	,script:	Inome3	,under_writable:	true	,cleartext_filename:	''},

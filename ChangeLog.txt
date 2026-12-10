@@ -296,4 +296,7 @@ s:選択肢#tob('efg');
 	レンダリング機構の改善
 　　（style.css／default.css／main.js：link rel="preload"）
 
+2026.11.05 v5.20.4
+	リーディングモード対応のため、平文版に<main><article>タグを付与
+
 
