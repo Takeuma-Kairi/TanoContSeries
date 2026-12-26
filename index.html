@@ -54,27 +54,27 @@
 
 <body>
 	<!--====== 画面上部のタブ選択リボン ===============================-->
-	<!--====== 最初は「①選ぶ」タブがアクティブになっている======================-->
+	<!--====== 最初は「①選ぶ」タブがアクティブになっている============-->
 	<header id="header">		
 		<nav>
 			<ul>
-        <li onclick="change_tab(1)" id="li_select" class="active-li">
-          <a href="#" onclick="change_tab(1)" class="a_without_underline">①選ぶ</a>
-        </li>
+				<li onclick="change_tab(1)" id="li_select" class="active-li">
+					<a href="#" onclick="change_tab(1)" class="a_without_underline">①選ぶ</a>
+				</li>
         
 				<li onclick="change_tab(2)" id="li_page" class="non-active_li">
-          <a href="#" onclick="change_tab(2)" class="a_without_underline">②みる</a>
-        </li>
-        
-				<hr> <!--区切り線。本来、この要素はここにあるべきではないらしいが、うまく表示されているので無視して入れている。-->
+					<a href="#" onclick="change_tab(2)" class="a_without_underline">②みる</a>
+				</li>
+        　
+				<hr> <!--区切り線。本来、この要素は<ul>内にあるべきではないらしいが、うまく表示されているので無視して入れている。-->
         
 				<li onclick="change_tab(3)" id="li_summary" class="non-active_li">
-          <a href="#" onclick="change_tab(3)" class="a_without_underline">まとめ</a>
-        </li>
+					<a href="#" onclick="change_tab(3)" class="a_without_underline">まとめ</a>
+				</li>
         
 				<li onclick="change_tab(0)" id="li_setting" class="non-active_li">
-          <a href="#" onclick="change_tab(0)" class="a_without_underline">設定</a>
-        </li>
+					<a href="#" onclick="change_tab(0)" class="a_without_underline">設定</a>
+				</li>
 			</ul>
 		</nav>
 	</header>
@@ -83,30 +83,29 @@
   <!-- ストーリーを選択する欄================================================================ -->
 
 	<div class="tabDiv tD_select" id="tabDiv_select">
-	  <p class="guide_sentence1">
-      まずは
-      <span class="system_hl">
-        <a href="#" onclick='load_data("UserTour");'>画面説明</a>
-      </span>
-      をご覧ください。
-    </p>
-    
-		<p class="guide_sentence1">
-      下の表でストーリーを選択してください。選択後「②みる」に遷移します。
-    </p>
-    
-    <p class="guide_sentence2">
-      デフォルトでは、最近作ったものから順に並んでいます（降順-作成順）。<br>
-      また「シリーズ」「時系列」は目安であり、厳密な規定はありません。
-		</p>
-    
-    <p class="guide_sentence2">
-      もしくは
-      <span class="system_hl">
-        <a href="https://drive.google.com/drive/folders/1dUMt5m08Rx0HRrgmrJwZMhN_93_sbY4U?usp=drive_link" target="_blank" rel="noopener noreferrer">ストーリー依存関係</a></span>図から選択。
-		</p>
 
-		<p>
+		<div class="guide_links guide_sentence2">
+			<p>
+				<ul>
+					<li><span class="system_hl">
+					<a href="#" onclick='load_data("UserTour");'>ⓘ画面説明ツアー</a></span>
+					</li>
+					
+					<li>
+					<span class="system_hl">
+				<a href="https://drive.google.com/drive/folders/1dUMt5m08Rx0HRrgmrJwZMhN_93_sbY4U?usp=drive_link" target="_blank" rel="noopener noreferrer">ストーリーの依存関係図</a></span>（外部リンク）
+					</li>
+				</ul>
+			</p>
+			
+		</div>
+
+			<p class="guide_sentence1">
+				下の表でストーリーを選択して<br>開始してください
+			</p>			
+					
+				</span>
+
       <label>ソート順: 
           <select onchange="sort_story_select_table()" id="sort_order_sel">
             <option value="ascend">昇順</option>
@@ -125,8 +124,8 @@
 
 		<table class="story_select_table" id="story_select_table">
 			<tr>
-				<th>補助タイトル</th>
-				<th>ファイル名</th>
+				<th>タイトル</th>
+				<th>FILE ID</th>
 				<th>シリーズ</th>
         
         <!--↓↓作成順と時系列順は、煩雑になるので表示はしないが、ソート用にデータは書いておく-->

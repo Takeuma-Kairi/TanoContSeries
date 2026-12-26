@@ -119,28 +119,57 @@ nav ul li {
   font-size:200%;
   font-weight:bold;
 }
-/* =========================================================== */
-/* ページ選択表 */
+
+/* ページ選択表 =========================================== */
 .story_select_table{
   border-collapse:collapse;	/* 表内部の隣接するセルのボーダーを重ねて表示する */
   margin:auto;
+  border-spacing: 0;	/* td間のスペースをなくすことで、ボーダーラインを途切れさせないようにする */
+  text-align: left;
 }
 
-.story_select_table tr td{
-  padding:5px;
-}
-
-
-/* 見出し */
-.story_select_table tr th{	
+.story_select_table th{	/* 表見出し */
+  font-weight: normal;
+  font-size: 90%;
   padding:10px;
 }
 
+.story_select_table tr td{	/* 各行、セル */
+  padding:5px;
+  height: 2.5rem;
+  word-break: auto-phrase;
+}
+
+
+
+/* １列目＝タイトルが書いてある場所。強調する。 */
+.story_select_table tr td:nth-of-type(1){ 
+	font-weight: bold;
+	text-decoration: underline;
+}
+
+.story_select_table td:nth-of-type(1)::before{ 
+	font-weight: nomal;
+	/* content: "→ "; */
+}
+
+
+/* ２列目＝ストーリーファイル名が書いてある場所。強調しないが存在感は出す。 */
+.story_select_table tr td:nth-of-type(2){ 
+	font-size: 80%;
+	font-style: italic;
+}
+
+.story_select_table tr td:nth-of-type(3){ 
+	white-space: nowrap;
+	font-size: 80%;
+}
 
 /* 作成順と時系列順は隠しておく */
 .hidden_th{
   display:none;
 }
+
 /* =========================================================== */
 /* コマンドボタン全般 */
 .tool_button{
@@ -353,7 +382,7 @@ hr{
 /* ================================= */
 /* 使い方ガイド文章用 */
 .guide_sentence1{
-  font-size: 1.1em;
+  font-size: 1em;
   font-weight: bold;
 }
 
@@ -363,4 +392,8 @@ hr{
 
 .guide_sentence3{
   margin-top:30px;
+}
+
+.guide_links{
+	text-align: left;
 }

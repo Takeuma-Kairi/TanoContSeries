@@ -47,7 +47,13 @@ header {
 }
 
 /* ページ選択用の表 枠の色、フォントの色 */
-.story_select_table tr, td, th{
-  border: gray solid 1px;
+.story_select_table  td{
+  border-bottom: gray solid 1px;
+  color: black;
+}
+.story_select_table  th{
+  border-bottom: gray solid 1px;
+  border-top: gray solid 1px;
+  background-color: #cbcbcb;
   color: black;
 }

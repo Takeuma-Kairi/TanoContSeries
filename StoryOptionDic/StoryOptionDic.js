@@ -1,3 +1,11 @@
+// STORY_OPTIONSは、各ストーリーの表示形式などを制御する
+
+// name: ストーリー名
+// script : ストーリーが入っている変数名
+// under_writable : 下に積み上げて表示の可否（分岐があるなら不可、false）
+// cleartext_filename : 平文版ファイル名（StoryCleartextディレクトリ内部の.html）。用意してないなら空文字
+
+
 const STORY_OPTIONS = 
 [
 {name:	'UserTour'	,script:	UserTour	,under_writable:	false	,cleartext_filename:	''},
