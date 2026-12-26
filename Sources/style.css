@@ -397,3 +397,8 @@ hr{
 .guide_links{
 	text-align: left;
 }
+
+.guide_links_ul{
+	width: fit-content;
+	margin: auto;
+}

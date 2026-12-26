@@ -86,7 +86,7 @@
 
 		<div class="guide_links guide_sentence2">
 			<p>
-				<ul>
+				<ul class="guide_links_ul">
 					<li><span class="system_hl">
 					<a href="#" onclick='load_data("UserTour");'>ⓘ画面説明ツアー</a></span>
 					</li>
@@ -97,29 +97,28 @@
 					</li>
 				</ul>
 			</p>
-			
 		</div>
 
 			<p class="guide_sentence1">
 				下の表でストーリーを選択して<br>開始してください
 			</p>			
-					
-				</span>
+		
+		
 
-      <label>ソート順: 
-          <select onchange="sort_story_select_table()" id="sort_order_sel">
-            <option value="ascend">昇順</option>
-            <option value="descend" selected>降順</option>
-          </select>
-      </label>
-
-      <label>／条件: 
+	  <label>ソート条件: 
           <select onchange="sort_story_select_table()" id="sort_category_sel">
             <option value="made" selected>作成順</option>
             <option value="series">シリーズ順</option>
             <option value="history">時系列順</option>
           </select>
       </label>
+      <label>／ソート順: 
+          <select onchange="sort_story_select_table()" id="sort_order_sel">
+            <option value="ascend">昇順</option>
+            <option value="descend" selected>降順</option>
+          </select>
+      </label>
+
 		</p>
 
 		<table class="story_select_table" id="story_select_table">
