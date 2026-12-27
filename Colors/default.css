@@ -26,6 +26,12 @@ header {
 .modalDiv{
   background-color: white;
   border-color:#474747;
+  color: #000000;
+}
+
+/* モーダルウインドウ背景 */
+.modalDiv::backdrop{
+	background: rgba(0, 0, 0, 0.2);
 }
 
 /* ページの選択肢、ハイパーリンクのテキストのフォントカラー */

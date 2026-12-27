@@ -998,16 +998,33 @@ function straight_mov(){
 }
 
 //##############################################################################
-//モーダルメニューを閉じる
-function close_modal() {
-  document.getElementById("modalDiv").style.display = "none";
-}
-// - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
 //モーダルメニューを開く
 function open_map(){
-  document.getElementById("modalDiv").style.display = "block";
+  document.getElementById("modalDiv").showModal();
 }
 
+// - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+//モーダルメニューを閉じる
+function close_modal() {
+  document.getElementById("modalDiv").close();
+}
+
+//モーダルメニューの外を押しても閉じるようにする
+document.getElementById("modalDiv").addEventListener('click', (event) => {
+	const dialog=document.getElementById("modalDiv");
+    const rect = dialog.getBoundingClientRect();
+	//クリックした位置がモーダルメニューかどうかを判定する
+    const isOutside =
+      event.clientX < rect.left ||
+      event.clientX > rect.right ||
+      event.clientY < rect.top ||
+      event.clientY > rect.bottom;
+
+    if (isOutside) {
+      dialog.close();
+    }
+  });
 
 //##############################################################################
 
@@ -1041,8 +1058,8 @@ function mapping(mokuji){ //引数mokujiは整数。ページ固有画像名の�
 //##############################################################################
 //モーダルウインドウにイントロダクションを表示
 function show_introduction(story_name){
-  document.getElementById("modalDiv").style.display="inline-block";
-
+	document.getElementById("modalDiv").showModal();
+  
   //ストーリーのオプションの確認
   let story_option = STORY_OPTIONS.find( ({ name }) => name == story_name );
   //下に積み上げて表示が可能か

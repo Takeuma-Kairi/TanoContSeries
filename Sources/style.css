@@ -217,6 +217,7 @@ nav ul li {
 /*モーダルなウィンドウ =================*/
 /*イントロダクション、アブストラクトを表示するのが存在意義です*/
 .modalDiv{
+ box-sizing: border-box;
   border-style: solid;
   border-width:9px;
   position:fixed;
@@ -227,7 +228,7 @@ nav ul li {
   width:80%;
   max-width: 580px;
   min-width:360px;  /*iPhone14の縦長画面でちょうどいい幅*/
-  display:none; 
+  /* display:none;  */
   overflow-y: scroll;
   padding-top: 40px;  /*introductionのタイトルを見切れさせない余白*/
   border-radius:10px;
@@ -235,6 +236,8 @@ nav ul li {
 
 /*モーダルウィンドウを閉じるボタン*/
 .modal_abst_btn{
+	
+ box-sizing: border-box;
   text-align: center;
  font-size: 15px;
  background-color:#6c6c6c;
@@ -244,7 +247,7 @@ nav ul li {
  margin:auto;
  inset:0; /*margin:autoとinset:0とで、中央ぞろえ*/
  margin-top:100px; /*上のタブにかからないような、ちょうどいい位置*/
- height:20px;
+ height:2.5rem;
  width:80%;
  max-width: 580px;
  min-width:360px;  /*iPhone14の縦長画面でちょうどいい幅*/

@@ -31,12 +31,12 @@
   
   <title>大陸シリーズ BTAP 5.20.3</title>
   
-  <link rel="preload" href="Sources/style.css?260603" as="style"/>
-  <link rel="preload" href="Colors/default.css" as="style"/>
-  <link rel="preload" href="Sources/main.js?261105"  as="script"/>
+  <link rel="preload" href="Sources/style.css?261227" as="style"/>
+  <link rel="preload" href="Colors/default.css?261227" as="style"/>
+  <link rel="preload" href="Sources/main.js?261227"  as="script"/>
   
   <meta name="viewport" content="width=device-width" />
-  <link rel="stylesheet" href="Sources/style.css?260603"/>
+  <link rel="stylesheet" href="Sources/style.css?261227"/>
   
   <!-- デフォルトのカラースキーム -->
   <link id="colorscheme" rel="stylesheet" href="Colors/default.css"/>
@@ -188,12 +188,16 @@
 	
 	<!-- ================================ -->
 		
-	<div id="modalDiv" class="modalDiv" >
+<!-- 	<div id="modalDiv" class="modalDiv" >
 		<div onclick="close_modal()" class="modal_abst_btn"><a href="#" class="a_without_underline" accesskey="x">閉じる(<u>X</u>)</a></div>
 		<div id="abst_desc" class="modal_abst_desc"></div>
-	</div>
+	</div> -->
 		
-		
+	<dialog id="modalDiv" class="modalDiv" >
+		<div id="abst_desc" class="modal_abst_desc"></div>
+		<div onclick="close_modal()" class="modal_abst_btn"><a href="#" class="a_without_underline" accesskey="x">閉じる(<u>X</u>)</a></div>
+	</dialog>
+	
   <!-- 設定欄================================================================ -->
 	<div class="tabDiv tD_setting" id="tabDiv_setting">
 
@@ -436,8 +440,8 @@
   </div>
   
 <!--主要なJSコード-->
-<script src="Sources/main.js?260719" defer></script>
-<script src="Sources/BTAP_script.js?20251210" defer></script>
+<script src="Sources/main.js?261227" defer></script>
+<script src="Sources/BTAP_script.js?261227" defer></script>
 
 	<!-- ストーリーのJS -->
 <script src="StoryJS/Kunugi.js?20251130" defer></script>

@@ -8,6 +8,11 @@ body{
 .modalDiv{
   background-color: #293134;
   border-color: #6D84BD;
+  color: #FFFFFF;
+}
+/* モーダルウインドウ背景 */
+.modalDiv::backdrop{
+	background: rgba(0, 0, 0, 0.4);
 }
 
 h1{
