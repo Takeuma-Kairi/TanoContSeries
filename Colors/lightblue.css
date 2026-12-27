@@ -55,15 +55,13 @@ header {
 	color: #EBEBEB;
 }
 
-/* ストーリー選択テーブル */
-.story_select_table tr{
-  border: #123354 solid 1px;
-	color: black;
-}
 
-.story_select_table tr td{
-  border:#123354 solid 1px;
+/* ストーリー選択用の表 枠の色、フォントの色 */
+.story_select_table  td{
+  border-bottom: #9ec4eb solid 1px;
+  color: black;
 }
-.story_select_table tr th{
-  border: #123354 solid 1px;
+.story_select_table  th{
+  background-color: #9ec4eb;
+  color: white;
 }

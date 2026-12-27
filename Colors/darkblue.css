@@ -63,16 +63,18 @@ header {
 	color: #2E2E2E;
 }
 
-.story_select_table tr{
-  border: #70EBDE solid 1px;
-}
 
-.story_select_table tr td{
-  border:#70EBDE solid 1px;
-}
 
-.story_select_table tr th{
-  border:#70EBDE solid 1px;
+
+/* ストーリー選択用の表 枠の色、フォントの色 */
+.story_select_table td{
+  
+  border-bottom: #166488 solid 2px;
+  color: white;
+}
+.story_select_table  th{
+  background-color: #166488;
+  color: white;
 }
 
 /*フォームだけ白背景にする*/

@@ -52,7 +52,7 @@ header {
 	color: #eaeaea;
 }
 
-/* ページ選択用の表 枠の色、フォントの色 */
+/* ストーリー選択用の表 枠の色、フォントの色 */
 .story_select_table  td{
   border-bottom: gray solid 1px;
   color: black;
